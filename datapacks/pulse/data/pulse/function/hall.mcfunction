@@ -1,4 +1,7 @@
 execute if score @s pl_lock matches 1.. run return 0
+execute if entity @s[tag=au_hall] run return run function pulse:au/hall
+execute if entity @s[x=-6,y=97,z=19,dx=10,dy=9,dz=5] run return run function pulse:au/arrive
+execute if entity @s[x=-9,y=97,z=7,dx=16,dy=6,dz=13] run return run title @s actionbar [{"text":""},{"text":"✦   Портал AU    ","color":"#CFAFFF"},{"text":"Пройди под аркой, чтобы попасть в зал других вселенных","color":"white"}]
 execute unless entity @s[x=-88,y=95,z=-88,dx=176,dy=136,dz=176] if entity @s[gamemode=adventure] run return run function pulse:hub
 execute if entity @s[x=55,y=97,z=66,dx=6,dy=1,dz=6] run return run function pulse:route/01/enter
 execute if entity @s[x=-45,y=97,z=66,dx=6,dy=1,dz=6] run return run function pulse:route/02/enter
@@ -39,4 +42,4 @@ execute if entity @s[x=58,y=97,z=-45,dx=10,dy=4,dz=8] run return run function pu
 execute if entity @s[x=58,y=97,z=55,dx=10,dy=4,dz=8] run return run function pulse:route/16/hint
 execute if entity @s[x=-5,y=97,z=59,dx=8,dy=4,dz=10] run return run function pulse:route/17/hint
 execute if entity @s[x=58,y=97,z=-4,dx=10,dy=4,dz=8] run return run function pulse:route/18/hint
-title @s actionbar [{"text":""},{"text":"♥ ","color":"red"},{"score":{"name":"@s","objective":"pl_wins"},"color":"gold"},{"text":" / 18","color":"gray"},{"text":"    ◆ Полёт 1–8, 17","color":"#FFDD63"},{"text":"    ◆ Хард 9–16, 18","color":"#FF5E70"},{"text":"    17 Фриск  /  18 Чара","color":"#CFAFFF"},{"text":"    /trigger menu","color":"#72F8DD"}]
+title @s actionbar [{"text":""},{"text":"♥ ","color":"red"},{"score":{"name":"@s","objective":"pl_wins"},"color":"gold"},{"text":" / 40","color":"gray"},{"text":"    ◆ Полёт 1–8, 17","color":"#FFDD63"},{"text":"    ◆ Хард 9–16, 18","color":"#FF5E70"},{"text":"    Портал AU впереди","color":"#CFAFFF"},{"text":"    /trigger menu","color":"#72F8DD"}]

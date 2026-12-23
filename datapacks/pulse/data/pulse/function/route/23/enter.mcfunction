@@ -1,0 +1,14 @@
+function pulse:begin
+tag @s add au_hall
+scoreboard players set @s pl_route 23
+scoreboard players set @s pl_moment 0
+stopsound @s music
+execute in minecraft:overworld run tp @s 4959.5 992 250.5 -7.4 16
+title @s times 3 23 9
+title @s subtitle [{"text":"Киллер","color":"#FF465F"},{"text":"   ·   3104 м","color":"#BCB6DA"}]
+title @s title {"text":"23  Мишень","color":"#FFDD63"}
+tellraw @s [{"text":""},{"text":"Killer Sans   ","color":"#FF465F"},{"text":"Кольца мишени и ножи перекроют путь.","color":"white"}]
+tellraw @s [{"text":""},{"text":"Ракета в слоте 1   ","color":"#72F8DD"},{"text":"ПКМ в полёте  •  перезарядка 8 с","color":"#BCB6DA"}]
+tellraw @s [{"text":""},{"text":"7 контрольных точек.  ","color":"#FFDD63"},{"text":"Прыжок → пробел в воздухе.  ","color":"#BCB6DA"},{"text":"Лети вдоль искр.  ","color":"#72F8DD"},{"text":"[Меню]","color":"#FFDD63","bold":true,"click_event":{"action":"run_command","command":"/trigger menu"}}]
+tellraw @s [{"text":""},{"text":"↓ Золотые искры — пикируй.    ","color":"#FFB42D"},{"text":"↑ Мятные — поднимай нос.","color":"#73FFB1"}]
+execute at @s run playsound minecraft:block.beacon.activate master @s ~ ~ ~ 0.42 1.45

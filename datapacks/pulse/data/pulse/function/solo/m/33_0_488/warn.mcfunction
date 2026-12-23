@@ -1,0 +1,12 @@
+particle minecraft:dust{color:[1.0f,0.69f,0.06f],scale:2.3f} ~38 ~26.32 ~2.52 0.09 0.09 0.09 0 2 force @s
+particle minecraft:dust{color:[1.0f,0.69f,0.06f],scale:2.3f} ~36 ~26.32 ~2.52 0.09 0.09 0.09 0 2 force @s
+particle minecraft:dust{color:[1.0f,0.69f,0.06f],scale:2.3f} ~34 ~26.32 ~2.52 0.09 0.09 0.09 0 2 force @s
+particle minecraft:dust{color:[1.0f,0.69f,0.06f],scale:2.3f} ~33 ~37.68 ~2.52 0.09 0.09 0.09 0 2 force @s
+particle minecraft:dust{color:[1.0f,0.69f,0.06f],scale:2.3f} ~35 ~37.68 ~2.52 0.09 0.09 0.09 0 2 force @s
+particle minecraft:dust{color:[1.0f,0.69f,0.06f],scale:2.3f} ~37 ~37.68 ~2.52 0.09 0.09 0.09 0 2 force @s
+particle minecraft:dust{color:[1.0f,0.69f,0.06f],scale:2.3f} ~26.32 ~29 ~2.52 0.09 0.09 0.09 0 2 force @s
+particle minecraft:dust{color:[1.0f,0.69f,0.06f],scale:2.3f} ~26.32 ~31 ~2.52 0.09 0.09 0.09 0 2 force @s
+particle minecraft:dust{color:[1.0f,0.69f,0.06f],scale:2.3f} ~26.32 ~33 ~2.52 0.09 0.09 0.09 0 2 force @s
+particle minecraft:dust{color:[1.0f,0.69f,0.06f],scale:2.3f} ~37.68 ~32 ~2.52 0.09 0.09 0.09 0 2 force @s
+particle minecraft:dust{color:[1.0f,0.69f,0.06f],scale:2.3f} ~37.68 ~30 ~2.52 0.09 0.09 0.09 0 2 force @s
+particle minecraft:dust{color:[1.0f,0.69f,0.06f],scale:2.3f} ~37.68 ~28 ~2.52 0.09 0.09 0.09 0 2 force @s

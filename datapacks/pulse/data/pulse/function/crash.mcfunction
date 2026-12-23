@@ -30,6 +30,28 @@ execute if score @s pl_route matches 15 run function pulse:route/15/return
 execute if score @s pl_route matches 16 run function pulse:route/16/return
 execute if score @s pl_route matches 17 run function pulse:route/17/return
 execute if score @s pl_route matches 18 run function pulse:route/18/return
+execute if score @s pl_route matches 19 run function pulse:route/19/return
+execute if score @s pl_route matches 20 run function pulse:route/20/return
+execute if score @s pl_route matches 21 run function pulse:route/21/return
+execute if score @s pl_route matches 22 run function pulse:route/22/return
+execute if score @s pl_route matches 23 run function pulse:route/23/return
+execute if score @s pl_route matches 24 run function pulse:route/24/return
+execute if score @s pl_route matches 25 run function pulse:route/25/return
+execute if score @s pl_route matches 26 run function pulse:route/26/return
+execute if score @s pl_route matches 27 run function pulse:route/27/return
+execute if score @s pl_route matches 28 run function pulse:route/28/return
+execute if score @s pl_route matches 29 run function pulse:route/29/return
+execute if score @s pl_route matches 30 run function pulse:route/30/return
+execute if score @s pl_route matches 31 run function pulse:route/31/return
+execute if score @s pl_route matches 32 run function pulse:route/32/return
+execute if score @s pl_route matches 33 run function pulse:route/33/return
+execute if score @s pl_route matches 34 run function pulse:route/34/return
+execute if score @s pl_route matches 35 run function pulse:route/35/return
+execute if score @s pl_route matches 36 run function pulse:route/36/return
+execute if score @s pl_route matches 37 run function pulse:route/37/return
+execute if score @s pl_route matches 38 run function pulse:route/38/return
+execute if score @s pl_route matches 39 run function pulse:route/39/return
+execute if score @s pl_route matches 40 run function pulse:route/40/return
 scoreboard players set @s pl_lock 12
 scoreboard players set @s pl_gear 3
 scoreboard players set @s pl_show 0

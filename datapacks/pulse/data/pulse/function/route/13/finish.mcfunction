@@ -17,4 +17,4 @@ tellraw @s [{"text":""},{"text":"13  Время десерта","color":"#F6A0F4
 execute if score @s pl_new matches 1 run tellraw @s [{"text":""},{"text":"★  Личный рекорд!","color":"#FFDD63","bold":true}]
 execute if score @s pl_new matches 0 run function pulse:route/13/score
 tellraw @s [{"text":""},{"text":"[Ещё раз]","color":"#72F8DD","bold":true,"click_event":{"action":"run_command","command":"/trigger fly set 13"}},{"text":"    [Дальше → 14]","color":"#FFDD63","bold":true,"click_event":{"action":"run_command","command":"/trigger fly set 14"}},{"text":"    [Все трассы]","color":"#BCB6DA","click_event":{"action":"run_command","command":"/trigger menu"}}]
-execute if score @s pl_award matches 1 if score @s pl_wins matches 18 run function pulse:victory
+execute if score @s pl_award matches 1 if score @s pl_wins matches 40 run function pulse:victory

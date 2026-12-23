@@ -1,0 +1,16 @@
+setblock 341 96 -295 minecraft:redstone_block
+setblock 343 96 -295 minecraft:redstone_block
+setblock 340 96 -294 minecraft:redstone_block
+setblock 341 96 -294 minecraft:sea_lantern
+setblock 342 96 -294 minecraft:redstone_block
+setblock 343 96 -294 minecraft:redstone_block
+setblock 344 96 -294 minecraft:redstone_block
+setblock 340 96 -293 minecraft:redstone_block
+setblock 341 96 -293 minecraft:redstone_block
+setblock 342 96 -293 minecraft:redstone_block
+setblock 343 96 -293 minecraft:redstone_block
+setblock 344 96 -293 minecraft:redstone_block
+setblock 341 96 -292 minecraft:redstone_block
+setblock 342 96 -292 minecraft:redstone_block
+setblock 343 96 -292 minecraft:redstone_block
+setblock 342 96 -291 minecraft:redstone_block

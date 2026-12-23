@@ -1,5 +1,6 @@
 execute unless entity @s[tag=sf_pilot] if entity @a[tag=sf_pilot] run return run function pulse:solo/busy
 function pulse:begin
+tag @s remove au_hall
 function pulse:solo/take
 scoreboard players set @s pl_route 15
 scoreboard players set @s pl_moment 0

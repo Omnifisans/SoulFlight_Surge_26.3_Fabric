@@ -1,0 +1,16 @@
+setblock 180 96 -202 minecraft:redstone_block
+setblock 182 96 -202 minecraft:redstone_block
+setblock 179 96 -201 minecraft:redstone_block
+setblock 180 96 -201 minecraft:sea_lantern
+setblock 181 96 -201 minecraft:redstone_block
+setblock 182 96 -201 minecraft:redstone_block
+setblock 183 96 -201 minecraft:redstone_block
+setblock 179 96 -200 minecraft:redstone_block
+setblock 180 96 -200 minecraft:redstone_block
+setblock 181 96 -200 minecraft:redstone_block
+setblock 182 96 -200 minecraft:redstone_block
+setblock 183 96 -200 minecraft:redstone_block
+setblock 180 96 -199 minecraft:redstone_block
+setblock 181 96 -199 minecraft:redstone_block
+setblock 182 96 -199 minecraft:redstone_block
+setblock 181 96 -198 minecraft:redstone_block

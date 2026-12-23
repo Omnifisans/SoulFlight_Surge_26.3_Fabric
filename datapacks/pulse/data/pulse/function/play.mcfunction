@@ -1,4 +1,6 @@
 stopsound @s record
+execute if entity @s[tag=au_hall] if score @s pl_song matches 0 run return run scoreboard players set @s pl_wait -1
+execute if score @s pl_song matches 19..40 run return run scoreboard players set @s pl_wait -1
 execute if score @s pl_mute matches 1 run return 0
 execute if score @s pl_song matches -1 run return 0
 stopsound @s music

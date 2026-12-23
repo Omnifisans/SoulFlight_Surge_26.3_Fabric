@@ -1,0 +1,13 @@
+execute positioned ~-7.295 ~0.1 ~-1.93 if entity @s[dx=1.47,dy=1.34,dz=2.86] run return run scoreboard players set @s sf_hit 1
+execute positioned ~4.825 ~0.1 ~-1.93 if entity @s[dx=1.47,dy=1.34,dz=2.86] run return run scoreboard players set @s sf_hit 1
+execute positioned ~-5.275 ~2.18 ~-1.93 if entity @s[dx=1.47,dy=1.34,dz=2.86] run return run scoreboard players set @s sf_hit 1
+execute positioned ~2.805 ~2.18 ~-1.93 if entity @s[dx=1.47,dy=1.34,dz=2.86] run return run scoreboard players set @s sf_hit 1
+execute positioned ~-3.255 ~4.26 ~-1.93 if entity @s[dx=1.47,dy=1.34,dz=2.86] run return run scoreboard players set @s sf_hit 1
+execute positioned ~0.785 ~4.26 ~-1.93 if entity @s[dx=1.47,dy=1.34,dz=2.86] run return run scoreboard players set @s sf_hit 1
+execute positioned ~-1.235 ~6.34 ~-1.93 if entity @s[dx=1.47,dy=1.34,dz=2.86] run return run scoreboard players set @s sf_hit 1
+execute positioned ~0.785 ~8.42 ~-1.93 if entity @s[dx=1.47,dy=1.34,dz=2.86] run return run scoreboard players set @s sf_hit 1
+execute positioned ~-3.255 ~8.42 ~-1.93 if entity @s[dx=1.47,dy=1.34,dz=2.86] run return run scoreboard players set @s sf_hit 1
+execute positioned ~2.805 ~10.5 ~-1.93 if entity @s[dx=1.47,dy=1.34,dz=2.86] run return run scoreboard players set @s sf_hit 1
+execute positioned ~-5.275 ~10.5 ~-1.93 if entity @s[dx=1.47,dy=1.34,dz=2.86] run return run scoreboard players set @s sf_hit 1
+execute positioned ~4.825 ~12.58 ~-1.93 if entity @s[dx=1.47,dy=1.34,dz=2.86] run return run scoreboard players set @s sf_hit 1
+execute positioned ~-7.295 ~12.58 ~-1.93 if entity @s[dx=1.47,dy=1.34,dz=2.86] run return run scoreboard players set @s sf_hit 1

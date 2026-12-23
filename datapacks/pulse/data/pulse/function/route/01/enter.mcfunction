@@ -1,4 +1,5 @@
 function pulse:begin
+tag @s remove au_hall
 scoreboard players set @s pl_route 1
 scoreboard players set @s pl_moment 0
 execute in minecraft:overworld run tp @s 95.5 992 250.5 6.6 16

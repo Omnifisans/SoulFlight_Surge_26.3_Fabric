@@ -1,0 +1,12 @@
+execute if entity @s[x=6788,y=-64,z=2560,dx=182,dy=1103,dz=47] run return run function pulse:route/33/lights/p2304
+execute if entity @s[x=6788,y=-64,z=2608,dx=182,dy=1103,dz=47] run return run function pulse:route/33/lights/p2352
+execute if entity @s[x=6788,y=-64,z=2656,dx=182,dy=1103,dz=47] run return run function pulse:route/33/lights/p2400
+execute if entity @s[x=6788,y=-64,z=2704,dx=182,dy=1103,dz=47] run return run function pulse:route/33/lights/p2448
+execute if entity @s[x=6788,y=-64,z=2752,dx=182,dy=1103,dz=47] run return run function pulse:route/33/lights/p2496
+execute if entity @s[x=6788,y=-64,z=2800,dx=182,dy=1103,dz=47] run return run function pulse:route/33/lights/p2544
+execute if entity @s[x=6788,y=-64,z=2848,dx=182,dy=1103,dz=47] run return run function pulse:route/33/lights/p2592
+execute if entity @s[x=6788,y=-64,z=2896,dx=182,dy=1103,dz=47] run return run function pulse:route/33/lights/p2640
+execute if entity @s[x=6788,y=-64,z=2944,dx=182,dy=1103,dz=47] run return run function pulse:route/33/lights/p2688
+execute if entity @s[x=6788,y=-64,z=2992,dx=182,dy=1103,dz=47] run return run function pulse:route/33/lights/p2736
+execute if entity @s[x=6788,y=-64,z=3040,dx=182,dy=1103,dz=47] run return run function pulse:route/33/lights/p2784
+execute if entity @s[x=6788,y=-64,z=3088,dx=182,dy=1103,dz=47] run return run function pulse:route/33/lights/p2832
