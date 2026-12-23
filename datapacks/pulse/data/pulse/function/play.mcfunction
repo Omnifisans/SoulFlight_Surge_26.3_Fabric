@@ -1,6 +1,4 @@
 stopsound @s record
-execute if entity @s[tag=au_hall] if score @s pl_song matches 0 run return run scoreboard players set @s pl_wait -1
-execute if score @s pl_song matches 19..40 run return run scoreboard players set @s pl_wait -1
 execute if score @s pl_mute matches 1 run return 0
 execute if score @s pl_song matches -1 run return 0
 stopsound @s music
@@ -23,3 +21,25 @@ execute if score @s pl_song matches 15 run return run function pulse:ost/t15
 execute if score @s pl_song matches 16 run return run function pulse:ost/t16
 execute if score @s pl_song matches 17 run return run function pulse:ost/t17
 execute if score @s pl_song matches 18 run return run function pulse:ost/t18
+execute if score @s pl_song matches 19 run return run function pulse:ost/t19
+execute if score @s pl_song matches 20 run return run function pulse:ost/t20
+execute if score @s pl_song matches 21 run return run function pulse:ost/t21
+execute if score @s pl_song matches 22 run return run function pulse:ost/t22
+execute if score @s pl_song matches 23 run return run function pulse:ost/t23
+execute if score @s pl_song matches 24 run return run function pulse:ost/t24
+execute if score @s pl_song matches 25 run return run function pulse:ost/t25
+execute if score @s pl_song matches 26 run return run function pulse:ost/t26
+execute if score @s pl_song matches 27 run return run function pulse:ost/t27
+execute if score @s pl_song matches 28 run return run function pulse:ost/t28
+execute if score @s pl_song matches 29 run return run function pulse:ost/t29
+execute if score @s pl_song matches 30 run return run function pulse:ost/t30
+execute if score @s pl_song matches 31 run return run function pulse:ost/t31
+execute if score @s pl_song matches 32 run return run function pulse:ost/t32
+execute if score @s pl_song matches 33 run return run function pulse:ost/t33
+execute if score @s pl_song matches 34 run return run function pulse:ost/t34
+execute if score @s pl_song matches 35 run return run function pulse:ost/t35
+execute if score @s pl_song matches 36 run return run function pulse:ost/t36
+execute if score @s pl_song matches 37 run return run function pulse:ost/t37
+execute if score @s pl_song matches 38 run return run function pulse:ost/t38
+execute if score @s pl_song matches 39 run return run function pulse:ost/t39
+execute if score @s pl_song matches 40 run return run function pulse:ost/t40

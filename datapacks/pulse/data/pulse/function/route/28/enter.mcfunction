@@ -8,6 +8,7 @@ title @s times 3 23 9
 title @s subtitle [{"text":"Bad Time Trio","color":"#FFF1BE"},{"text":"   ·   3168 м","color":"#BCB6DA"}]
 title @s title {"text":"28  Три судьбы","color":"#FFDD63"}
 tellraw @s [{"text":""},{"text":"Bad Time Trio   ","color":"#FFF1BE"},{"text":"Санс → Папирус → Чара → общая атака.","color":"white"}]
+tellraw @s [{"text":""},{"text":"♫  Triple The Threat","color":"#CFAFFF"},{"text":"    [Музыка вкл/выкл]","color":"#CFAFFF","click_event":{"action":"run_command","command":"/trigger music"}}]
 tellraw @s [{"text":""},{"text":"Ракета в слоте 1   ","color":"#72F8DD"},{"text":"ПКМ в полёте  •  перезарядка 8 с","color":"#BCB6DA"}]
 tellraw @s [{"text":""},{"text":"7 контрольных точек.  ","color":"#FFDD63"},{"text":"Прыжок → пробел в воздухе.  ","color":"#BCB6DA"},{"text":"Лети вдоль искр.  ","color":"#72F8DD"},{"text":"[Меню]","color":"#FFDD63","bold":true,"click_event":{"action":"run_command","command":"/trigger menu"}}]
 tellraw @s [{"text":""},{"text":"↓ Золотые искры — пикируй.    ","color":"#FFB42D"},{"text":"↑ Мятные — поднимай нос.","color":"#73FFB1"}]
