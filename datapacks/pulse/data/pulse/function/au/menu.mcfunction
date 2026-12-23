@@ -1,6 +1,6 @@
 tellraw @s [{"text":""},{"text":"ПОЛЁТ ДУШИ   ","color":"#CFAFFF","bold":true},{"text":"♥ ","color":"red"},{"score":{"name":"@s","objective":"pl_wins"},"color":"gold"},{"text":" / 40","color":"gray"},{"text":"   /   ЗАЛ AU","color":"#72F8DD"}]
-execute if entity @a[tag=sf_pilot] run tellraw @s [{"text":""},{"text":"Хард сейчас проходит  ","color":"#FF615A"},{"selector":"@a[tag=sf_pilot,limit=1]","color":"#FFDD63"}]
-execute unless entity @a[tag=sf_pilot] run tellraw @s [{"text":""},{"text":"Хард свободен.  ","color":"#72F8DD"},{"text":"Можно выбрать одну из красных трасс.","color":"#BCB6DA"}]
+function pulse:solo/seats
+tellraw @s [{"text":"Хард  ","color":"#FF615A","bold":true},{"score":{"name":"#pilots","objective":"sf_sys"},"color":"gold"},{"text":" / 2     ","color":"gold"},{"text":"Для совместного полёта выберите один номер.","color":"#BCB6DA"}]
 tellraw @s [{"text":""},{"text":"Нажми на номер или название трассы.","color":"white"}]
 tellraw @s [{"text":""},{"text":"Swap Papyrus   ","color":"#FF9944"},{"text":"19  Второе дыхание","color":"#FFDD63","bold":true,"click_event":{"action":"run_command","command":"/trigger fly set 19"}},{"text":"   /   ","color":"#BCB6DA"},{"text":"30  Рикошет","color":"#FF615A","bold":true,"click_event":{"action":"run_command","command":"/trigger fly set 30"}}]
 tellraw @s [{"text":""},{"text":"Fell Sans   ","color":"#FF5544"},{"text":"20  Пекло","color":"#FFDD63","bold":true,"click_event":{"action":"run_command","command":"/trigger fly set 20"}},{"text":"   /   ","color":"#BCB6DA"},{"text":"31  Багровая клетка","color":"#FF615A","bold":true,"click_event":{"action":"run_command","command":"/trigger fly set 31"}}]

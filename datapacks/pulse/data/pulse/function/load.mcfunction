@@ -22,7 +22,6 @@ scoreboard objectives add p_pb38 dummy
 scoreboard objectives add p_pb39 dummy
 scoreboard objectives add p_pb40 dummy
 scoreboard objectives add sf_sys dummy
-scoreboard objectives add sf_pass dummy
 scoreboard objectives add sf_z dummy
 scoreboard objectives add sf_d dummy
 scoreboard objectives add sf_age dummy
@@ -30,7 +29,6 @@ scoreboard objectives add sf_phase dummy
 scoreboard objectives add sf_hit dummy
 scoreboard objectives add sf_even dummy
 scoreboard objectives add sf_leave minecraft.custom:minecraft.leave_game
-scoreboard players add #run sf_sys 0
 scoreboard players add #held sf_sys 0
 function pulse:solo/clear
 scoreboard objectives add pl_cue dummy
@@ -100,3 +98,5 @@ scoreboard players set #twenty pl_tick 20
 scoreboard players set #clock pl_tick 0
 function pulse:rules
 function pulse:team
+scoreboard objectives add sf_range dummy
+scoreboard objectives add sf_synced dummy

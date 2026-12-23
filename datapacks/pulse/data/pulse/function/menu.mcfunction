@@ -2,8 +2,8 @@ scoreboard players set @s menu 0
 execute if entity @s[tag=au_hall] run return run function pulse:au/menu
 tellraw @s [{"text":""},{"text":"ПОЛЁТ ДУШИ   ","color":"#CFAFFF","bold":true},{"text":"♥ ","color":"red"},{"score":{"name":"@s","objective":"pl_wins"},"color":"gold"},{"text":" / 40","color":"gray"},{"text":"   /   РАЗЛОМ","color":"#72F8DD"}]
 tellraw @s [{"text":""},{"text":"◆  Полёт    ","color":"gold"},{"text":"◆  Хард    ","color":"red"},{"text":"Нажми на название трассы","color":"#BCB6DA"}]
-execute if entity @a[tag=sf_pilot] run tellraw @s [{"text":""},{"text":"Хард сейчас проходит  ","color":"#FF615A"},{"selector":"@a[tag=sf_pilot,limit=1]","color":"#FFDD63"}]
-execute unless entity @a[tag=sf_pilot] run tellraw @s [{"text":""},{"text":"Хард свободен.  ","color":"#72F8DD"},{"text":"Можно выбрать одну из красных трасс.","color":"#BCB6DA"}]
+function pulse:solo/seats
+tellraw @s [{"text":"Хард  ","color":"#FF615A","bold":true},{"score":{"name":"#pilots","objective":"sf_sys"},"color":"gold"},{"text":" / 2     ","color":"gold"},{"text":"Для совместного полёта выберите один номер.","color":"#BCB6DA"}]
 tellraw @s [{"text":""},{"text":"[Открыть зал AU]","color":"#CFAFFF","bold":true,"click_event":{"action":"run_command","command":"/trigger au"}},{"text":"   19–40  •  альтернативные вселенные","color":"white"}]
 tellraw @s [{"text":""},{"text":"Флауи / Азриэль  ","color":"#BCB6DA"},{"text":"◆ ","color":"gold"},{"text":" 01 · Золотые цветы ","color":"#FFE348","bold":true,"click_event":{"action":"run_command","command":"/trigger fly set 1"}},{"text":"◆ ","color":"red"},{"text":" 09 · Звёздный дождь ","color":"#ABCAFF","bold":true,"click_event":{"action":"run_command","command":"/trigger fly set 9"}}]
 tellraw @s [{"text":""},{"text":"Ториэль  ","color":"#BCB6DA"},{"text":"◆ ","color":"gold"},{"text":" 02 · Огни Руин ","color":"#D0A9FF","bold":true,"click_event":{"action":"run_command","command":"/trigger fly set 2"}},{"text":"◆ ","color":"red"},{"text":" 10 · За дверью ","color":"#D0A9FF","bold":true,"click_event":{"action":"run_command","command":"/trigger fly set 10"}}]

@@ -1,4 +1,5 @@
-execute unless entity @s[tag=sf_pilot] if entity @a[tag=sf_pilot] run return run function pulse:solo/busy
+function pulse:solo/seats
+execute unless entity @s[tag=sf_pilot] if score #pilots sf_sys matches 2.. run return run function pulse:solo/busy
 function pulse:begin
 function pulse:solo/take
 tag @s add au_hall
@@ -13,5 +14,5 @@ tellraw @s [{"text":""},{"text":"Murder Time Trio   ","color":"#FF776B"},{"text"
 tellraw @s [{"text":""},{"text":"Ракета в слоте 1   ","color":"#72F8DD"},{"text":"ПКМ в полёте  •  перезарядка 8 с","color":"#BCB6DA"}]
 tellraw @s [{"text":""},{"text":"7 контрольных точек.  ","color":"#FFDD63"},{"text":"Прыжок → пробел в воздухе.  ","color":"#BCB6DA"},{"text":"Лети вдоль искр.  ","color":"#72F8DD"},{"text":"[Меню]","color":"#FFDD63","bold":true,"click_event":{"action":"run_command","command":"/trigger menu"}}]
 tellraw @s [{"text":""},{"text":"↓ Золотые искры — пикируй.    ","color":"#FFB42D"},{"text":"↑ Мятные — поднимай нос.","color":"#73FFB1"}]
-tellraw @s [{"text":""},{"text":"ХАРД  ","color":"#FF615A"},{"text":"Золотые искры и «!» отмечают зону удара. ","color":"gold"},{"text":"Чтобы передать ход, введи /trigger hub.","color":"#BCB6DA"}]
+tellraw @s [{"text":""},{"text":"ХАРД  ","color":"#FF615A"},{"text":"Золотые искры и «!» отмечают зону удара. ","color":"gold"},{"text":"Атаки общие. У каждого свой таймер и свои контрольные точки.","color":"#BCB6DA"}]
 execute at @s run playsound minecraft:block.beacon.activate master @s ~ ~ ~ 0.42 1.45

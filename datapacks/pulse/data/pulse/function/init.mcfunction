@@ -37,6 +37,6 @@ tellraw @s [{"text":""},{"text":"✦  ","color":"#FFDD63"},{"text":"Выбери
 tellraw @s [{"text":""},{"text":"На старте разбегись, прыгни и нажми пробел ещё раз в воздухе.","color":"white"}]
 tellraw @s [{"text":""},{"text":"Удерживай компас 1,2 с или введи  ","color":"#BCB6DA"},{"text":"[/trigger hub]","color":"#72F8DD","click_event":{"action":"run_command","command":"/trigger hub"}},{"text":"    Трассы зала  ","color":"#BCB6DA"},{"text":"[/trigger menu]","color":"#FFDD63","bold":true,"click_event":{"action":"run_command","command":"/trigger menu"}}]
 execute at @s run playsound minecraft:block.amethyst_block.chime master @s ~ ~ ~ 0.85 0.8
-tellraw @s [{"text":""},{"text":"Хард проходят по очереди.  ","color":"#FF615A"},{"text":"В обычных тоннелях можно летать вместе.","color":"#BCB6DA"}]
+tellraw @s [{"text":""},{"text":"Можно летать вдвоём и на харде.  ","color":"#72F8DD"},{"text":"Выберите одну красную трассу и стартуйте вместе.","color":"#BCB6DA"}]
 scoreboard players enable @s au
 tellraw @s [{"text":""},{"text":"[Зал AU]","color":"#CFAFFF","bold":true,"click_event":{"action":"run_command","command":"/trigger au"}},{"text":"   11 портретов · 22 трассы   ","color":"white"},{"text":"[Меню]","color":"#72F8DD","bold":true,"click_event":{"action":"run_command","command":"/trigger menu"}}]

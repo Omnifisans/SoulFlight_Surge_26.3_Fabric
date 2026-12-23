@@ -1,3 +1,2 @@
 tag @s remove sf_pilot
-scoreboard players set #held sf_sys 0
-function pulse:solo/clear
+execute unless entity @a[tag=sf_pilot] run function pulse:solo/unplug

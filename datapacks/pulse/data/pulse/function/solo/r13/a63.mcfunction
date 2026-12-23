@@ -1,6 +1,9 @@
 scoreboard players set @s sf_d 3152
 scoreboard players operation @s sf_d -= @s sf_z
-scoreboard players set @s sf_age 0
-scoreboard players operation @s sf_age = #a63 sf_phase
+execute if score @s sf_d matches ..-19 if entity @a[tag=sf_pilot,scores={pl_mode=2,pl_route=13,sf_z=3082..3170},limit=1] run return 0
+execute if score @s sf_d matches ..-4 if entity @a[tag=sf_pilot,scores={pl_mode=2,pl_route=13,sf_z=3082..3155},limit=1] run return 0
+scoreboard players operation @s sf_range = @s sf_d
+execute if score @s sf_d matches 51.. if entity @a[tag=sf_pilot,scores={pl_mode=2,pl_route=13,sf_z=3102..3155},limit=1] run scoreboard players set @s sf_range 50
+function pulse:solo/read
 function pulse:solo/m/13_6_488/tick
-scoreboard players operation #a63 sf_phase = @s sf_age
+execute if score @s sf_age matches 1.. if score @s sf_synced matches 0 run function pulse:solo/mark

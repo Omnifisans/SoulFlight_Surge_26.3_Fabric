@@ -1,6 +1,7 @@
-execute unless entity @s[tag=sf_pilot] if entity @a[tag=sf_pilot] if score @s fly matches 30..40 run return run function pulse:solo/busy
-execute unless entity @s[tag=sf_pilot] if entity @a[tag=sf_pilot] if score @s fly matches 9..16 run return run function pulse:solo/busy
-execute unless entity @s[tag=sf_pilot] if entity @a[tag=sf_pilot] if score @s fly matches 18 run return run function pulse:solo/busy
+function pulse:solo/seats
+execute unless entity @s[tag=sf_pilot] if score #pilots sf_sys matches 2.. if score @s fly matches 9..16 run return run function pulse:solo/busy
+execute unless entity @s[tag=sf_pilot] if score #pilots sf_sys matches 2.. if score @s fly matches 18 run return run function pulse:solo/busy
+execute unless entity @s[tag=sf_pilot] if score #pilots sf_sys matches 2.. if score @s fly matches 30..40 run return run function pulse:solo/busy
 scoreboard players operation @s pl_route = @s fly
 scoreboard players set @s restart 0
 scoreboard players set @s retry 0

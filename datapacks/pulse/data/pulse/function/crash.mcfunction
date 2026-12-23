@@ -1,4 +1,3 @@
-execute if entity @s[tag=sf_pilot] run function pulse:solo/clear
 scoreboard players set @s pl_click 0
 scoreboard players set @s pl_buffer 0
 scoreboard players set @s pl_push 0
@@ -7,6 +6,7 @@ scoreboard players set @s pl_cool 0
 scoreboard players set @s pl_cd 0
 scoreboard players set @s retry 0
 scoreboard players set @s pl_mode 1
+execute if entity @s[tag=sf_pilot] unless entity @a[tag=sf_pilot,scores={pl_mode=2}] run function pulse:solo/clear
 scoreboard players set @s pl_hold -1
 scoreboard players add @s pl_drops 1
 scoreboard players add @s pl_time 60
