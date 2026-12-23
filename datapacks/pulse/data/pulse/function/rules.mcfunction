@@ -1,0 +1,14 @@
+gamerule minecraft:keep_inventory true
+gamerule minecraft:immediate_respawn true
+gamerule minecraft:fall_damage false
+gamerule minecraft:spawn_mobs false
+gamerule minecraft:advance_weather false
+gamerule minecraft:advance_time false
+gamerule minecraft:elytra_movement_check false
+gamerule minecraft:respawn_radius 0
+gamerule minecraft:show_advancement_messages false
+gamerule minecraft:show_death_messages false
+gamerule minecraft:send_command_feedback false
+gamerule minecraft:command_block_output false
+gamerule minecraft:pvp false
+gamerule minecraft:locator_bar false

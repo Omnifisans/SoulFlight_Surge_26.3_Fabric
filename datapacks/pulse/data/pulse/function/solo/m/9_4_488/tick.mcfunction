@@ -1,0 +1,12 @@
+execute if score @s sf_d matches ..-19 run return run function pulse:solo/retire
+execute if score @s sf_age matches 0 if score @s sf_d matches ..-3 run return 0
+execute unless loaded ~32 ~32 ~5 run return 0
+execute if score @s sf_age matches 0 run return run function pulse:solo/m/9_4_488/spawn
+execute unless entity @e[type=minecraft:block_display,tag=sf_root,dx=64,dy=64,dz=10,limit=1] run return run function pulse:solo/m/9_4_488/spawn
+function pulse:solo/age
+execute if score @s sf_age matches 2 run function pulse:solo/m/9_4_488/warn
+execute if score @s sf_age matches 7 run function pulse:solo/m/9_4_488/warn
+execute if score @s sf_age matches 10 run function pulse:solo/m/9_4_488/flash
+execute if score @s sf_age matches 12 run kill @e[type=minecraft:block_display,tag=sf_signal,dx=64,dy=64,dz=10]
+execute if score @s sf_even matches 0 run function pulse:solo/m/9_4_488/motion
+execute if score @s sf_d matches -3..3 if score @s sf_age matches 19..44 run function pulse:solo/m/9_4_488/impact

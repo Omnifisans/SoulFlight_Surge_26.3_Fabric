@@ -1,0 +1,1 @@
+execute at @e[type=minecraft:block_display,tag=sf_arm0,dx=64,dy=64,dz=10,tag=sf_root,limit=1] run function pulse:solo/m/18_8_488/h0

@@ -1,0 +1,11 @@
+setblock 73 104 40 minecraft:redstone_block
+setblock 73 104 42 minecraft:redstone_block
+setblock 73 103 39 minecraft:redstone_block
+setblock 73 103 40 minecraft:pearlescent_froglight
+setblock 73 103 41 minecraft:redstone_block
+setblock 73 103 42 minecraft:redstone_block
+setblock 73 103 43 minecraft:redstone_block
+setblock 73 102 40 minecraft:redstone_block
+setblock 73 102 41 minecraft:redstone_block
+setblock 73 102 42 minecraft:redstone_block
+setblock 73 101 41 minecraft:redstone_block

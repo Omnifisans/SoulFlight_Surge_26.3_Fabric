@@ -1,0 +1,3 @@
+scoreboard players operation @s pl_tenths = @s p_pb1
+function pulse:record_time
+tellraw @s [{"text":""},{"text":"♥   ","color":"#FF5E70"},{"text":" 01 · Золотые цветы ","color":"#FFE348","bold":true,"click_event":{"action":"run_command","command":"/trigger fly set 1"}},{"text":"     ","color":"white"},{"score":{"name":"@s","objective":"pl_minutes"},"color":"white"},{"text":":","color":"white"},{"score":{"name":"@s","objective":"pl_s10"},"color":"white"},{"score":{"name":"@s","objective":"pl_sec"},"color":"white"},{"text":",","color":"white"},{"score":{"name":"@s","objective":"pl_part"},"color":"white"}]

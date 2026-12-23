@@ -1,0 +1,12 @@
+execute if entity @s[x=2884,y=-64,z=256,dx=182,dy=1103,dz=47] run return run function pulse:route/16/lights/p0
+execute if entity @s[x=2884,y=-64,z=304,dx=182,dy=1103,dz=47] run return run function pulse:route/16/lights/p48
+execute if entity @s[x=2884,y=-64,z=352,dx=182,dy=1103,dz=47] run return run function pulse:route/16/lights/p96
+execute if entity @s[x=2884,y=-64,z=400,dx=182,dy=1103,dz=47] run return run function pulse:route/16/lights/p144
+execute if entity @s[x=2884,y=-64,z=448,dx=182,dy=1103,dz=47] run return run function pulse:route/16/lights/p192
+execute if entity @s[x=2884,y=-64,z=496,dx=182,dy=1103,dz=47] run return run function pulse:route/16/lights/p240
+execute if entity @s[x=2884,y=-64,z=544,dx=182,dy=1103,dz=47] run return run function pulse:route/16/lights/p288
+execute if entity @s[x=2884,y=-64,z=592,dx=182,dy=1103,dz=47] run return run function pulse:route/16/lights/p336
+execute if entity @s[x=2884,y=-64,z=640,dx=182,dy=1103,dz=47] run return run function pulse:route/16/lights/p384
+execute if entity @s[x=2884,y=-64,z=688,dx=182,dy=1103,dz=47] run return run function pulse:route/16/lights/p432
+execute if entity @s[x=2884,y=-64,z=736,dx=182,dy=1103,dz=47] run return run function pulse:route/16/lights/p480
+execute if entity @s[x=2884,y=-64,z=784,dx=182,dy=1103,dz=47] run return run function pulse:route/16/lights/p528

@@ -1,0 +1,20 @@
+scoreboard players set @s pl_cue 0
+execute if entity @s[x=4,y=-64,z=1444,dx=182,dy=1103,dz=62] run particle minecraft:dust{color:[1.0f,0.65f,0.10f],scale:1.6f} 83.12 655.43 1510.5 0.035 0.035 0.035 0 2 force @s
+execute if entity @s[x=4,y=-64,z=1450,dx=182,dy=1103,dz=62] run particle minecraft:dust{color:[1.0f,0.65f,0.10f],scale:1.6f} 84.97 651.89 1516.5 0.035 0.035 0.035 0 2 force @s
+execute if entity @s[x=4,y=-64,z=1456,dx=182,dy=1103,dz=62] run particle minecraft:dust{color:[1.0f,0.65f,0.10f],scale:1.6f} 87.09 648.08 1522.5 0.035 0.035 0.035 0 2 force @s
+execute if entity @s[x=4,y=-64,z=1462,dx=182,dy=1103,dz=62] run particle minecraft:dust{color:[1.0f,0.65f,0.10f],scale:1.6f} 89.42 644 1528.5 0.035 0.035 0.035 0 2 force @s
+execute if entity @s[x=4,y=-64,z=1468,dx=182,dy=1103,dz=62] run particle minecraft:dust{color:[1.0f,0.65f,0.10f],scale:1.6f} 91.91 639.76 1534.5 0.035 0.035 0.035 0 2 force @s
+execute if entity @s[x=4,y=-64,z=1474,dx=182,dy=1103,dz=62] run particle minecraft:dust{color:[1.0f,0.65f,0.10f],scale:1.6f} 94.49 635.42 1540.5 0.035 0.035 0.035 0 2 force @s
+execute if entity @s[x=4,y=-64,z=1480,dx=182,dy=1103,dz=62] run particle minecraft:dust{color:[1.0f,0.65f,0.10f],scale:1.6f} 97.13 631.07 1546.5 0.035 0.035 0.035 0 2 force @s
+execute if entity @s[x=4,y=-64,z=1486,dx=182,dy=1103,dz=62] run particle minecraft:dust{color:[1.0f,0.65f,0.10f],scale:1.6f} 99.75 626.78 1552.5 0.035 0.035 0.035 0 2 force @s
+execute if entity @s[x=4,y=-64,z=1492,dx=182,dy=1103,dz=62] run particle minecraft:dust{color:[1.0f,0.65f,0.10f],scale:1.6f} 102.33 622.64 1558.5 0.035 0.035 0.035 0 2 force @s
+execute if entity @s[x=4,y=-64,z=1498,dx=182,dy=1103,dz=62] run particle minecraft:dust{color:[1.0f,0.65f,0.10f],scale:1.6f} 104.81 618.71 1564.5 0.035 0.035 0.035 0 2 force @s
+execute if entity @s[x=4,y=-64,z=1504,dx=182,dy=1103,dz=62] run particle minecraft:dust{color:[1.0f,0.65f,0.10f],scale:1.6f} 107.15 615.06 1570.5 0.035 0.035 0.035 0 2 force @s
+execute if entity @s[x=4,y=-64,z=1510,dx=182,dy=1103,dz=62] run particle minecraft:dust{color:[1.0f,0.65f,0.10f],scale:1.6f} 109.31 611.71 1576.5 0.035 0.035 0.035 0 2 force @s
+execute if entity @s[x=4,y=-64,z=1516,dx=182,dy=1103,dz=62] run particle minecraft:dust{color:[1.0f,0.65f,0.10f],scale:1.6f} 111.22 608.68 1582.5 0.035 0.035 0.035 0 2 force @s
+execute if entity @s[x=4,y=-64,z=1522,dx=182,dy=1103,dz=62] run particle minecraft:dust{color:[0.42f,0.91f,1.0f],scale:1.6f} 112.83 606.01 1588.5 0.035 0.035 0.035 0 2 force @s
+execute if entity @s[x=4,y=-64,z=1528,dx=182,dy=1103,dz=62] run particle minecraft:dust{color:[0.42f,0.91f,1.0f],scale:1.6f} 114.04 603.78 1594.5 0.035 0.035 0.035 0 2 force @s
+execute if entity @s[x=4,y=-64,z=1534,dx=182,dy=1103,dz=62] run particle minecraft:dust{color:[0.42f,0.91f,1.0f],scale:1.6f} 114.79 602.02 1600.5 0.035 0.035 0.035 0 2 force @s
+execute if entity @s[x=4,y=-64,z=1540,dx=182,dy=1103,dz=62] run particle minecraft:dust{color:[0.42f,0.91f,1.0f],scale:1.6f} 115.01 600.81 1606.5 0.035 0.035 0.035 0 2 force @s
+execute if entity @s[x=4,y=-64,z=1546,dx=182,dy=1103,dz=62] run particle minecraft:dust{color:[0.42f,0.91f,1.0f],scale:1.6f} 114.71 600.06 1612.5 0.035 0.035 0.035 0 2 force @s
+execute if entity @s[x=4,y=-64,z=1552,dx=182,dy=1103,dz=62] run particle minecraft:dust{color:[0.42f,0.91f,1.0f],scale:1.6f} 113.92 599.38 1618.5 0.035 0.035 0.035 0 2 force @s
