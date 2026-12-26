@@ -6,7 +6,7 @@ tag @s add au_hall
 scoreboard players set @s pl_route 31
 scoreboard players set @s pl_moment 0
 stopsound @s music
-execute in minecraft:overworld run tp @s 6495.5 992 250.5 -8.4 16
+execute in pulse:au run tp @s 6495.5 992 250.5 -8.4 16
 title @s times 3 23 9
 title @s subtitle [{"text":"Санс · Underfell","color":"#FF5544"},{"text":"   ·   2992 м","color":"#BCB6DA"}]
 title @s title {"text":"31  Багровая клетка","color":"#FF615A"}

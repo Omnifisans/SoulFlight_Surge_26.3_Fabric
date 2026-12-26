@@ -6,7 +6,7 @@ tag @s add au_hall
 scoreboard players set @s pl_route 39
 scoreboard players set @s pl_moment 0
 stopsound @s music
-execute in minecraft:overworld run tp @s 8031.5 992 250.5 -9.1 16
+execute in pulse:au run tp @s 8031.5 992 250.5 -9.1 16
 title @s times 3 23 9
 title @s subtitle [{"text":"Bad Time Trio","color":"#FFF1BE"},{"text":"   ·   3024 м","color":"#BCB6DA"}]
 title @s title {"text":"39  Тройной приговор","color":"#FF615A"}

@@ -5,7 +5,7 @@ tag @s remove au_hall
 function pulse:solo/take
 scoreboard players set @s pl_route 13
 scoreboard players set @s pl_moment 0
-execute in minecraft:overworld run tp @s 2399.5 992 250.5 9.2 16
+execute in pulse:undertale run tp @s 2399.5 992 250.5 9.2 16
 title @s times 3 23 9
 title @s subtitle [{"text":"Маффет","color":"#BCB6DA"},{"text":"   ·   ","color":"#BCB6DA"},{"text":"3008 м","color":"#FFDD63"}]
 title @s title {"text":"13  Время десерта","color":"#F6A0F4","bold":true}

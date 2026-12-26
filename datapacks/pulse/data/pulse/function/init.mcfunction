@@ -1,5 +1,5 @@
 gamemode adventure @s
-spawnpoint @s -1 97 0
+execute in minecraft:overworld run spawnpoint @s -1 97 0
 scoreboard players set @s pl_mute 0
 scoreboard players set @s pl_exit 0
 scoreboard players set @s pl_time 0

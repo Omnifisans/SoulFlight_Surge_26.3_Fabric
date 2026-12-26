@@ -3,7 +3,7 @@ tag @s add au_hall
 scoreboard players set @s pl_route 29
 scoreboard players set @s pl_moment 0
 stopsound @s music
-execute in minecraft:overworld run tp @s 6111.5 992 250.5 -8.9 16
+execute in pulse:au run tp @s 6111.5 992 250.5 -8.9 16
 title @s times 3 23 9
 title @s subtitle [{"text":"Murder Time Trio","color":"#FF776B"},{"text":"   ·   3168 м","color":"#BCB6DA"}]
 title @s title {"text":"29  Последний вдох","color":"#FFDD63"}

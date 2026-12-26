@@ -6,7 +6,7 @@ tag @s add au_hall
 scoreboard players set @s pl_route 35
 scoreboard players set @s pl_moment 0
 stopsound @s music
-execute in minecraft:overworld run tp @s 7263.5 992 250.5 -9.6 16
+execute in pulse:au run tp @s 7263.5 992 250.5 -9.6 16
 title @s times 3 23 9
 title @s subtitle [{"text":"Кросс","color":"#E4D7FF"},{"text":"   ·   2976 м","color":"#BCB6DA"}]
 title @s title {"text":"35  Перезапись","color":"#FF615A"}

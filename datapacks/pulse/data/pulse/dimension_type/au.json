@@ -1,0 +1,19 @@
+{
+  "has_skylight": false,
+  "has_ceiling": false,
+  "has_ender_dragon_fight": false,
+  "has_fixed_time": false,
+  "coordinate_scale": 1.0,
+  "ambient_light": 0.3,
+  "min_y": 64,
+  "height": 960,
+  "logical_height": 960,
+  "infiniburn": "#minecraft:infiniburn_overworld",
+  "skybox": "none",
+  "cardinal_light": "default",
+  "monster_spawn_light_level": 0,
+  "monster_spawn_block_light_limit": 0,
+  "attributes": {},
+  "timelines": "#minecraft:in_overworld",
+  "default_clock": "minecraft:overworld"
+}

@@ -1,0 +1,18 @@
+{
+  "type": "pulse:undertale",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "minecraft:the_void",
+      "layers": [
+        {
+          "height": 1,
+          "block": "minecraft:air"
+        }
+      ],
+      "structure_overrides": [],
+      "lakes": false,
+      "features": false
+    }
+  }
+}

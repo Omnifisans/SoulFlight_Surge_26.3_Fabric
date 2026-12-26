@@ -25,5 +25,5 @@ item replace entity @s hotbar.0 with minecraft:air
 item replace entity @s hotbar.8 with minecraft:air
 effect give @s minecraft:speed infinite 2 true
 scoreboard players set @s au 0
-execute if entity @s[tag=au_hall] in minecraft:overworld run tp @s 256.5 97 -255.5 0 -18
+execute if entity @s[tag=au_hall] in pulse:au run tp @s 256.5 97 -255.5 0 -18
 execute unless entity @s[tag=au_hall] in minecraft:overworld run tp @s -0.5 97 0.5 0 -19

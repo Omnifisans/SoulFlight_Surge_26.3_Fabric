@@ -1,5 +1,9 @@
 execute if entity @s[tag=sf_pilot] unless score @s pl_route matches 9..16 unless score @s pl_route matches 18 unless score @s pl_route matches 30..40 run function pulse:solo/release
 execute unless score @s pl_ready matches 1 run return run function pulse:init
+execute if score @s pl_mode matches 1.. if score @s pl_route matches 1..18 unless dimension pulse:undertale run return run function pulse:hub
+execute if score @s pl_mode matches 1.. if score @s pl_route matches 19..40 unless dimension pulse:au run return run function pulse:hub
+execute if score @s pl_mode matches 0 if entity @s[tag=au_hall] unless dimension pulse:au run return run function pulse:hub
+execute if score @s pl_mode matches 0 unless entity @s[tag=au_hall] unless dimension minecraft:overworld run return run function pulse:hub
 scoreboard players enable @s au
 scoreboard players enable @s fly
 scoreboard players enable @s hub

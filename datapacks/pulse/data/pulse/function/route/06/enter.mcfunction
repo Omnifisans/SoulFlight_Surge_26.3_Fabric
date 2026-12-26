@@ -2,7 +2,7 @@ function pulse:begin
 tag @s remove au_hall
 scoreboard players set @s pl_route 6
 scoreboard players set @s pl_moment 0
-execute in minecraft:overworld run tp @s 1055.5 992 250.5 7.4 16
+execute in pulse:undertale run tp @s 1055.5 992 250.5 7.4 16
 title @s times 3 23 9
 title @s subtitle [{"text":"Меттатон","color":"#BCB6DA"},{"text":"   ·   ","color":"#BCB6DA"},{"text":"3152 м","color":"#FFDD63"}]
 title @s title {"text":"06  Прямой эфир","color":"#FF81C3","bold":true}
